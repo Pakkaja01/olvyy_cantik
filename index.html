@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untuk Kamu yang Cantik</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #444;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 90%;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 1.5rem;
+        }
+
+        #message-box {
+            min-height: 100px;
+            margin: 20px 0;
+            font-size: 1.1rem;
+            line-height: 1.5;
+            font-style: italic;
+        }
+
+        button {
+            background-color: #ff4d6d;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        button:hover {
+            background-color: #c9184a;
+            transform: scale(1.05);
+        }
+
+        .heart {
+            color: #ff4d6d;
+            font-size: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+    <h1>Hai, Cantik!</h1>
+    <div id="message-box">
+        Klik tombol di bawah untuk melihat pesan spesial buat kamu hari ini.
+    </div>
+    <button onclick="generateMessage()">Klik di Sini</button>
+</div>
+
+<script>
+    const messages = [
+        "Semangat ya kerjanya hari ini, cantik. Jangan lupa istirahat, dunia butuh senyumanmu!",
+        "Kamu tahu nggak? Kamu itu kayak kopi, bikin aku nggak bisa tidur karena mikirin cantiknya kamu.",
+        "Capek ya hari ini? Sini istirahat dulu. Ingat ya cantik, kamu sudah melakukan yang terbaik hari ini!",
+        "Kalau kamu ngerasa hari ini berat, inget ada aku yang selalu kagum sama hebatnya kamu, cantik.",
+        "Jangan lupa minum air putih ya, cantik. Aku nggak mau kamu sakit, soalnya nyari yang sepertimu itu mustahil.",
+        "Apapun yang kamu hadapi hari ini, kamu pasti bisa lewatkan. Semangat terus ya, si cantik kesayanganku!",
+        "Kamu itu kayak bintang, jauh sih tapi cahayanya selalu bisa nenangin hati aku. Semangat terus, cantik!",
+        "Jangan dengerin kata orang yang bikin kamu sedih. Di mataku, kamu itu versi tercantik yang pernah ada."
+    ];
+
+    function generateMessage() {
+        const randomIndex = Math.floor(Math.random() * messages.length);
+        document.getElementById('message-box').innerText = messages[randomIndex];
+    }
+</script>
+
+</body>
+</html>
